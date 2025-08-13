@@ -29,7 +29,7 @@ namespace AeroHockey.Audio
         {
             value = value == 0 ? 0.0001f : value;
 
-            _audioMixer.SetFloat(key, Mathf.Log10(value) * 20f);
+            _audioMixer.SetFloat(key, Mathf.Log10(value) * 20f - 20f);
         }
     }
 }

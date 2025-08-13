@@ -47,7 +47,7 @@ namespace AeroHockey.Data
                     Debug.Log($"[{nameof(JsonDataService)}] Writing file for the first time.");
                 }
 
-                FileStream stream = File.Create(dataPath);
+                using FileStream stream = File.Create(dataPath);
                 stream.Close();
 
                 string serializedJsonObject = JsonConvert.SerializeObject(data);
