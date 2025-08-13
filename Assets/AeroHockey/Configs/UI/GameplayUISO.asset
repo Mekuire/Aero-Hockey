@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f3a36110c4cf054bb653be5b6eff2e0, type: 3}
+  m_Name: GameplayUISO
+  m_EditorClassIdentifier: 
+  <HudUIHandler>k__BackingField: {fileID: 7711449388676988008, guid: 900dd4378ad6a0d40850dff4aeddaa6c, type: 3}
+  <PauseUIHandler>k__BackingField: {fileID: 5894694343386357928, guid: 6d908c1076aa4144ea2c3013728a2702, type: 3}
+  <SettingsUIHandler>k__BackingField: {fileID: 5153801206982920941, guid: e2735459f6e69bb48b092e00699a9588, type: 3}
+  <EndMatchUIHandler>k__BackingField: {fileID: 1097958216996914003, guid: 1c495f331250a4a4d8c4c96ad2cb45a4, type: 3}

@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f338ed811a383b44a3499acf85896f6, type: 3}
+  m_Name: FieldSetupsSO
+  m_EditorClassIdentifier: 
+  <FieldSetups>k__BackingField:
+  - <FieldPrefab>k__BackingField: {fileID: 7203462394608774789, guid: 28de10df70ac0a847b5d842668741b8c, type: 3}
+    <HitVFXPrefab>k__BackingField: {fileID: 2102587241560359923, guid: c5eefd50b175e404b89d3349bdcfe538, type: 3}
+    <FieldImage>k__BackingField: {fileID: 21300000, guid: e49edbc40382d064aad8d52251eed2ec, type: 3}
+    <BatColorVariations>k__BackingField:
+    - {fileID: 21300000, guid: ec5f67b7e4c49524ba3e8483f8a4cd12, type: 3}
+    - {fileID: 21300000, guid: a21974028066ac3488ffa50465b296e5, type: 3}
+    - {fileID: 21300000, guid: 040fd64c65ede7c48ad720a8ad6210ce, type: 3}
+    - {fileID: 21300000, guid: 5a2f5801d62b4d743b8985af615b1b27, type: 3}
+    <PuckColorVariations>k__BackingField:
+    - {fileID: 21300000, guid: 05fd085a932c9bc41800a302b053110d, type: 3}
+    - {fileID: 21300000, guid: db196fd09e3e9c04498ae9fb7f4d9548, type: 3}
+    - {fileID: 21300000, guid: 1892724aafb49ce45b356770ab10520b, type: 3}
+    - {fileID: 21300000, guid: f6ab200d57f4c9549815e95763dbc6eb, type: 3}
+  - <FieldPrefab>k__BackingField: {fileID: 2287174345525180279, guid: 0463fb8e039406e4f903b98e6cd20c4c, type: 3}
+    <HitVFXPrefab>k__BackingField: {fileID: 8848253759428553868, guid: ad8cb4152ad9a0041a8ed7a01bae75f7, type: 3}
+    <FieldImage>k__BackingField: {fileID: 21300000, guid: 122da1904c84ca04cb3f21a4c319afce, type: 3}
+    <BatColorVariations>k__BackingField:
+    - {fileID: 21300000, guid: 925dbefc46393a54ba9aa29af9f069fe, type: 3}
+    - {fileID: 21300000, guid: 1417e03cabf94914e8d69194ac39615b, type: 3}
+    - {fileID: 21300000, guid: 263b5ad170686074a960afcd4ca79069, type: 3}
+    - {fileID: 21300000, guid: a14c941853b418740882a5dc42a88562, type: 3}
+    <PuckColorVariations>k__BackingField:
+    - {fileID: 21300000, guid: c0ca0a4aa0f3b2d43a577ca97dec4df3, type: 3}
+    - {fileID: 21300000, guid: 8d81561952e95084289723ef9616aa2c, type: 3}
+    - {fileID: 21300000, guid: bd06288e2a3a66d438f59f71527992a9, type: 3}
+    - {fileID: 21300000, guid: 1a9ad00b6bad15d479eabe25001ff592, type: 3}

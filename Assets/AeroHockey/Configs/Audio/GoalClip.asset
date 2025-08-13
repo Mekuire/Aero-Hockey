@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a7bee53d4912d34bb98f4bdfe9c71b4, type: 3}
+  m_Name: GoalClip
+  m_EditorClassIdentifier: 
+  <MixerGroup>k__BackingField: {fileID: 8498395180388162585, guid: 978d26f914c875e4d9b922d4f533576d, type: 2}
+  <Clip>k__BackingField: {fileID: 8300000, guid: de99a49aa9c566e4cba3374a020d39e4, type: 3}

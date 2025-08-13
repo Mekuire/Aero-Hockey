@@ -1,0 +1,93 @@
+{
+    "name": "TouchControls",
+    "maps": [
+        {
+            "name": "Mobile",
+            "id": "bbae5768-befb-4316-b1a4-6fe396161cec",
+            "actions": [
+                {
+                    "name": "TouchOne",
+                    "type": "Value",
+                    "id": "e2625234-20f9-4d4d-b42d-6b9d82993698",
+                    "expectedControlType": "Touch",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "TouchTwo",
+                    "type": "Value",
+                    "id": "4da8f5cb-4ccc-48a1-9fdb-4207edb0568e",
+                    "expectedControlType": "Touch",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "618f75a4-dd58-4e64-943f-f20f77607601",
+                    "path": "<Touchscreen>/touch0",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "TouchOne",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "bf2a4a28-b0bf-438b-ab4a-5da52a28302b",
+                    "path": "<Touchscreen>/touch1",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "TouchTwo",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
+            "name": "Editor",
+            "id": "1eeb7715-0304-41a7-8dbe-c09d3dc54449",
+            "actions": [
+                {
+                    "name": "MousePosition",
+                    "type": "Value",
+                    "id": "89bd15d5-4281-4ed8-b4c4-72447c16816a",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "819f624c-d638-4a4d-b7d0-8e7a402082f4",
+                    "path": "<Mouse>/position",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "MousePosition",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "c203d480-fdb1-41cb-bfa9-42ecf63f70d0",
+                    "path": "<Touchscreen>/touch0/position",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "MousePosition",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

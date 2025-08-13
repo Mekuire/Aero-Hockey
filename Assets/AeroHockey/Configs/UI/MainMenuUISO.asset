@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd445497a3610004788f5506e78c5a01, type: 3}
+  m_Name: MainMenuUISO
+  m_EditorClassIdentifier: 
+  <MainMenuUIHandler>k__BackingField: {fileID: 8846754702755387405, guid: f2145a2d68316ed4989859d2fda318b3, type: 3}
+  <SettingsUIHandler>k__BackingField: {fileID: 2638593329892716978, guid: a39ba1b1dedb327458668f2a85fac6f6, type: 3}
